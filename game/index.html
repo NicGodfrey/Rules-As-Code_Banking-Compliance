@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eldoria 99 · 九十九境</title>
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; background: #0b0d14; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #wrap { position: relative; }
+  canvas {
+    display: block;
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+    max-width: 100vw;
+    max-height: 100vh;
+    aspect-ratio: 16 / 9;
+    background: #000;
+    outline: none;
+  }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="960" height="540" tabindex="0"></canvas></div>
+
+<script src="engine/namespace.js"></script>
+<script src="engine/physics.js"></script>
+<script src="engine/sprites.js"></script>
+<script src="engine/audio.js"></script>
+<script src="engine/input.js"></script>
+<script src="engine/renderer.js"></script>
+<script src="engine/levelloader.js"></script>
+<script src="entities/player.js"></script>
+<script src="entities/enemies.js"></script>
+<script src="entities/items.js"></script>
+<script src="ui/ui.js"></script>
+<script src="levels/world1.js"></script>
+<script src="levels/world2.js"></script>
+<script src="levels/world3.js"></script>
+<script src="levels/world4.js"></script>
+<script src="levels/world5.js"></script>
+<script src="levels/world6.js"></script>
+<script src="levels/world7.js"></script>
+<script src="levels/world8.js"></script>
+<script src="levels/world9.js"></script>
+<script src="engine/core.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
