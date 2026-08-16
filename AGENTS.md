@@ -17,6 +17,10 @@
 
 未经用户明确指示，不得修改 `.cursor/model-lock.json`、`.cursor/hooks.json`、`.cursor/hooks/model_lock_guard.py` 或上述规则文件。
 
+## 自定义子代理
+
+`.cursor/agents/` 下有 10 个抖音小游戏并发开发角色（`dy-01`…`dy-10`）。子代理 `model` **没有** `auto` 取值；「复制当前属性」的正确写法是 `model: inherit`。说明见 `.cursor/agents/README.md`。
+
 ## 关于本项目
 
 Python 项目，把《National Consumer Credit Protection Act 2009》(Cth) 第三章的部分条文规则化。入口是 `Evaluation.py`；`NCCPA.py` 是条文实现，`Definitions.py` 是法律概念与实体，`Unit_Testing.py` 是测试。唯一的非标准库依赖是 `tribool`。

@@ -12,6 +12,8 @@
 | `rules/00-model-lock.mdc` | 给 agent 看的硬规则 R1–R8，`alwaysApply: true`，每次会话都加载 | Cursor Agent / Chat |
 | `hooks.json` | 把守卫脚本挂到 `sessionStart` 和 `subagentStart` 两个时机 | Cursor |
 | `hooks/model_lock_guard.py` | 实际执行拦截与规则注入 | Cursor 调起 |
+| `agents/*.md` | 10 个抖音小游戏角色子代理，全部 `model: inherit`（复制父会话属性） | Cursor Task / 自动委托 |
+| `agents/README.md` | 子代理目录说明：为何是 inherit 而非 auto | 人 |
 | `../AGENTS.md` | 仓库根部的入口说明，指向本分区 | Cursor / CLI / 其他 agent |
 
 ## 能强制什么，不能强制什么
