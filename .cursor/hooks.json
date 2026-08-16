@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [
+      { "command": "python3 .cursor/hooks/model_lock_guard.py --event session-start" }
+    ],
+    "subagentStart": [
+      { "command": "python3 .cursor/hooks/model_lock_guard.py --event subagent-start" }
+    ]
+  }
+}
